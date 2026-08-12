@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "skipLibCheck": true,
+    "outDir": ".test-dist",
+    "rootDir": "src"
+  },
+  "include": [
+    "src/lib/suggestions.ts",
+    "src/lib/backend.ts",
+    "src/data/demo.ts",
+    "src/types.ts"
+  ]
+}

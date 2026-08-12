@@ -1,0 +1,14 @@
+node_modules
+dist
+src-tauri/target
+src-tauri/binaries/file-inbox-extractor-*
+src-tauri/gen/schemas
+*.log
+.DS_Store
+coverage
+.cache
+.test-dist
+.impeccable
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts

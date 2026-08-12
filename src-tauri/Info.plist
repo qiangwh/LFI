@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSDownloadsFolderUsageDescription</key>
+  <string>收件夹需要读取你选择的下载文件，以便在本机提取内容、分类并加入待确认队列。</string>
+  <key>NSDocumentsFolderUsageDescription</key>
+  <string>收件夹需要访问你选择的归档目录，以便在确认后移动文件并支持撤销。</string>
+</dict>
+</plist>
